@@ -1,0 +1,4 @@
+INTENT_PROMPT_VERSION = "intent-v1"
+RAG_PROMPT_VERSION = "rag-v1"
+RECOMMENDATION_PROMPT_VERSION = "recommendation-v1"
+
